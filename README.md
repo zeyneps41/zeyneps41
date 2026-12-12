@@ -55,12 +55,12 @@ Yapay zeka modellerini gerçek dünya problemlerine uyarlamayı; veri işleme ve
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zeyneps41&bg_color=0d1117&color=58a6ff&line=3b82f6&point=ffffff&area=true&hide_border=true" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YENI_KULLANICI_ADIN&theme=tokyo-night&bg_color=0d1117&hide_border=true&area=true" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zeyneps41&show_icons=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&hide_border=true" height="170" />
-  <img src="https://streak-stats.demolab.com/?user=zeyneps41&background=0d1117&ring=3b82f6&fire=3b82f6&currStreakLabel=c9d1d9&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=58a6ff&dates=8b949e&hide_border=true" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=YENI_KULLANICI_ADIN&show_icons=true&theme=tokyo-night&bg_color=0d1117&hide_border=true" height="170" />
+  <img src="https://streak-stats.demolab.com/?user=YENI_KULLANICI_ADIN&theme=tokyo-night&background=0d1117&hide_border=true" height="170" />
 </p>
 
 <p align="center">
