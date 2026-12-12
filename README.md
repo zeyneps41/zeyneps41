@@ -55,12 +55,7 @@ Yapay zeka modellerini gerçek dünya problemlerine uyarlamayı; veri işleme ve
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YENI_KULLANICI_ADIN&theme=tokyo-night&bg_color=0d1117&hide_border=true&area=true" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YENI_KULLANICI_ADIN&show_icons=true&theme=tokyo-night&bg_color=0d1117&hide_border=true" height="170" />
-  <img src="https://streak-stats.demolab.com/?user=YENI_KULLANICI_ADIN&theme=tokyo-night&background=0d1117&hide_border=true" height="170" />
+  <img src="https://streak-stats.demolab.com/?user=zeyneps41&theme=tokyo-night&background=0d1117&hide_border=true" height="170" />
 </p>
 
 <p align="center">
