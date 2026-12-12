@@ -1,12 +1,12 @@
 <!-- Üst Banner (Kendi banner görselini repoya ekleyip adını buraya yazabilirsin) -->
 <p align="center">
-  <img src="./banner.svg" alt="Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1e3a8a&height=140&section=header" width="100%" />
 </p>
 
 <h1 align="center">Zeynep Söylemez</h1>
 
 <p align="center">
-  <a href="https://linkedin.com/in/zeyneps41">
+  <a href="[https://linkedin.com/in/zeyneps41](https://www.linkedin.com/in/zeyneps%C3%B6ylemez/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BFI6T7QKlSuyUPtvjX11LHQ%3D%3D)">
     <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/zeyneps41">
