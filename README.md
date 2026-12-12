@@ -28,7 +28,7 @@ Yapay zeka modellerini gerçek dünya problemlerine uyarlamayı; veri işleme ve
 ## Research & Engineering
 
 * **Yapay Zeka & Derin Öğrenme**
-  * Computer Vision
+  * Görüntü İşleme
   * Retrieval-Augmented Generation (RAG)
 * **Yazılım Geliştirme**
   * Full-Stack Web & Mobil Uygulamalar
