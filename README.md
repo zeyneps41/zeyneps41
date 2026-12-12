@@ -6,7 +6,7 @@
 <h1 align="center">Zeynep Söylemez</h1>
 
 <p align="center">
-  <a href="www.linkedin.com/in/zeynepsöylemez>
+  <a href="www.linkedin.com/in/zeynepsöylemez">
     <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/zeyneps41">
