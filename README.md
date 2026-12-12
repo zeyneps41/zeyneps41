@@ -37,13 +37,19 @@ Yapay zeka modellerini gerçek dünya problemlerine uyarlamayı; veri işleme ve
 ## Technical Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,cpp,docker,linux,fastapi,git" />
+  <img src="https://skillicons.dev/icons?i=py,pytorch,opencv,sklearn,c,cpp,fastapi,django" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=nodejs,react,js,postgres,docker,git,figma" />
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/YOLOv8-181717?style=flat-square&logo=ultralytics&logoColor=white" />
   <img src="https://img.shields.io/badge/Hugging_Face-181717?style=flat-square&logo=huggingface&logoColor=FFD21E" />
-  <img src="https://img.shields.io/badge/SQL-181717?style=flat-square" />
   <img src="https://img.shields.io/badge/RAG-181717?style=flat-square" />
+  <img src="https://img.shields.io/badge/FAISS-181717?style=flat-square" />
+  <img src="https://img.shields.io/badge/Streamlit-181717?style=flat-square&logo=streamlit&logoColor=FF4B4B" />
+  <img src="https://img.shields.io/badge/Firebase-181717?style=flat-square&logo=firebase&logoColor=FFCA28" />
+  <img src="https://img.shields.io/badge/SQL-181717?style=flat-square" />
 </p>
 
 ## GitHub Activity
