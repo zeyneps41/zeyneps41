@@ -21,7 +21,7 @@
 
 Uçtan uca akıllı sistemler geliştirmeye odaklanan bir Yapay Zeka ve Veri Mühendisliği öğrencisi ve yazılım geliştiricisiyim.
 
-Çalışmalarım bilgisayarlı görü, makine öğrenmesi ve RAG (Retrieval-Augmented Generation) sistemlerinin yanı sıra Python, PyTorch, FastAPI, Django ve React Native ile full-stack web ve mobil uygulama geliştirme alanlarını kapsıyor.
+Çalışmalarım görüntü işleme, makine öğrenmesi ve RAG (Retrieval-Augmented Generation) sistemlerinin yanı sıra Python, PyTorch, FastAPI, Django ve React Native ile full-stack web ve mobil uygulama geliştirme alanlarını kapsıyor.
 
 Yapay zeka modellerini gerçek dünya problemlerine uyarlamayı; veri işleme ve model eğitiminden ölçeklenebilir backend mimarilerine ve kullanıcı odaklı arayüzlere kadar bütüncül ürünler tasarlamayı seviyorum.
 
